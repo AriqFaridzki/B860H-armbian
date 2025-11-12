@@ -1,0 +1,9 @@
+1. STB B860H
+2. USB to USB ( Male to male )
+3. SDCard 32GB ( for OS )
+4. Firmware : https://github.com/ophub/amlogic-s9xxx-openwrt?tab=readme-ov-file
+
+about specs.
+Amlogic S905X - 2GB ram - quadcore - 8GB Internal Storage
+
+
