@@ -1,7 +1,7 @@
 1. STB B860H
 2. USB to USB ( Male to male )
 3. SDCard 32GB ( for OS )
-4. Firmware : https://github.com/ophub/amlogic-s9xxx-openwrt?tab=readme-ov-file
+4. OS: https://github.com/ophub/amlogic-s9xxx-armbian/releases/download/Armbian_trixie_arm64_server_2025.11/Armbian_25.11.0_amlogic_s905x-b860h_trixie_5.15.196_server_2025.11.02.img.gz
 
 about specs.
 Amlogic S905X - 2GB ram - quadcore - 8GB Internal Storage
